@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akmalhassan.vercel.app/sitemap.xml

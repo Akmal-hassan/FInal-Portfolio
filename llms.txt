@@ -1,0 +1,20 @@
+# Akmal Hassan
+
+> Akmal Hassan is a frontend and MERN stack developer in Peshawar, Pakistan. Explore his React websites, Node.js APIs, online stores and booking projects.
+
+## Profile
+
+- [About Akmal](https://akmalhassan.vercel.app/#about): BS Computer Science student in Peshawar, Pakistan. Trained in the MERN stack at Saylani Mass IT Training.
+- [Web development services](https://akmalhassan.vercel.app/#work): Responsive React interfaces, online stores, Node.js back ends and REST API integration.
+- [Technical skills](https://akmalhassan.vercel.app/#stack): HTML, CSS, JavaScript, React, MongoDB, Express and Node.js.
+
+## Selected projects
+
+- [BlueBells](https://akmalhassan.vercel.app/#bluebells): Mobile phone store with a shopping cart, checkout and an admin dashboard for products and orders.
+- [Hotel booking](https://akmalhassan.vercel.app/#hotel-booking): A web application for comparing stays and requesting reservations.
+- [Restaurant website](https://akmalhassan.vercel.app/#restaurant): Responsive website for diners on mobile and desktop.
+
+## Hiring
+
+- [Common questions](https://akmalhassan.vercel.app/#faq): Frontend and full-stack work, education and project inquiries.
+- [Contact Akmal](https://akmalhassan.vercel.app/#contact): Project brief, email, LinkedIn and WhatsApp.
